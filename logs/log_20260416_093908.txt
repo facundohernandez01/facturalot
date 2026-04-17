@@ -1,0 +1,6 @@
+[2026-04-16 09:39:08] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 09:39:08] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 09:39:13] [INFO] Tipo: Nota de Crédito A (código 3)
+[2026-04-16 09:39:13] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 09:39:26] [WARN] Seleccioná un contribuyente antes de emitir NC
+[2026-04-16 09:39:44] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)

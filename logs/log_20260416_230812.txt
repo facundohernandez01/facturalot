@@ -1,0 +1,90 @@
+[2026-04-16 23:08:12] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 23:08:12] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 23:08:20] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 23:08:30] [WARN] 4 factura(s) eliminada(s)
+[2026-04-16 23:12:00] [OK] Excel cargado: 76 filas
+[2026-04-16 23:12:09] [OK] Fila 2: OK — Consumidor Final $50,277.60
+[2026-04-16 23:12:09] [OK] Fila 3: OK — Consumidor Final $93,625.00
+[2026-04-16 23:12:09] [OK] Fila 4: OK — Consumidor Final $36,464.80
+[2026-04-16 23:12:09] [OK] Fila 5: OK — Consumidor Final $56,782.40
+[2026-04-16 23:12:09] [OK] Fila 6: OK — Consumidor Final $129,266.00
+[2026-04-16 23:12:10] [OK] Fila 7: OK — Consumidor Final $33,183.88
+[2026-04-16 23:12:10] [OK] Fila 8: OK — Consumidor Final $42,501.00
+[2026-04-16 23:12:10] [OK] Fila 9: OK — Consumidor Final $40,129.00
+[2026-04-16 23:12:10] [OK] Fila 10: OK — Consumidor Final $43,481.00
+[2026-04-16 23:12:10] [OK] Fila 11: OK — Consumidor Final $91,543.00
+[2026-04-16 23:12:10] [OK] Fila 12: OK — Consumidor Final $61,450.75
+[2026-04-16 23:12:10] [OK] Fila 13: OK — Consumidor Final $38,312.90
+[2026-04-16 23:12:10] [OK] Fila 14: OK — Consumidor Final $59,719.30
+[2026-04-16 23:12:10] [OK] Fila 15: OK — Consumidor Final $42,308.00
+[2026-04-16 23:12:11] [OK] Fila 16: OK — Consumidor Final $75,517.00
+[2026-04-16 23:12:11] [OK] Fila 17: OK — Consumidor Final $45,588.90
+[2026-04-16 23:12:11] [OK] Fila 18: OK — Consumidor Final $83,570.00
+[2026-04-16 23:12:11] [OK] Fila 19: OK — Consumidor Final $342,392.75
+[2026-04-16 23:12:11] [OK] Fila 20: OK — Consumidor Final $70,784.50
+[2026-04-16 23:12:11] [OK] Fila 21: OK — Consumidor Final $34,792.20
+[2026-04-16 23:12:11] [OK] Fila 22: OK — Consumidor Final $36,971.60
+[2026-04-16 23:12:11] [OK] Fila 23: OK — Consumidor Final $203,262.00
+[2026-04-16 23:12:11] [OK] Fila 24: OK — Consumidor Final $54,432.75
+[2026-04-16 23:12:12] [OK] Fila 25: OK — Consumidor Final $255,249.26
+[2026-04-16 23:12:12] [OK] Fila 26: OK — Consumidor Final $40,975.50
+[2026-04-16 23:12:12] [OK] Fila 27: OK — Consumidor Final $64,104.75
+[2026-04-16 23:12:12] [OK] Fila 28: OK — Consumidor Final $114,661.20
+[2026-04-16 23:12:12] [OK] Fila 29: OK — Consumidor Final $56,376.80
+[2026-04-16 23:12:12] [OK] Fila 30: OK — Consumidor Final $116,134.00
+[2026-04-16 23:12:12] [OK] Fila 31: OK — Consumidor Final $211,767.16
+[2026-04-16 23:12:12] [OK] Fila 32: OK — Consumidor Final $73,395.00
+[2026-04-16 23:12:13] [OK] Fila 33: OK — Consumidor Final $57,126.40
+[2026-04-16 23:12:13] [OK] Fila 34: OK — Consumidor Final $133,769.50
+[2026-04-16 23:12:13] [OK] Fila 35: OK — Consumidor Final $56,432.85
+[2026-04-16 23:12:13] [OK] Fila 36: OK — Consumidor Final $61,263.00
+[2026-04-16 23:12:13] [OK] Fila 37: OK — Consumidor Final $44,236.80
+[2026-04-16 23:12:13] [OK] Fila 38: OK — Consumidor Final $64,280.70
+[2026-04-16 23:12:13] [OK] Fila 39: OK — Consumidor Final $55,089.90
+[2026-04-16 23:12:13] [OK] Fila 40: OK — Consumidor Final $36,909.00
+[2026-04-16 23:12:13] [OK] Fila 41: OK — Consumidor Final $41,078.00
+[2026-04-16 23:12:14] [OK] Fila 42: OK — Consumidor Final $41,831.00
+[2026-04-16 23:12:14] [OK] Fila 43: OK — Consumidor Final $38,054.70
+[2026-04-16 23:12:14] [OK] Fila 44: OK — Consumidor Final $53,790.00
+[2026-04-16 23:12:14] [OK] Fila 45: OK — Consumidor Final $51,054.30
+[2026-04-16 23:12:14] [OK] Fila 46: OK — Consumidor Final $66,843.90
+[2026-04-16 23:12:14] [OK] Fila 47: OK — Consumidor Final $61,082.00
+[2026-04-16 23:12:14] [OK] Fila 48: OK — Consumidor Final $61,052.00
+[2026-04-16 23:12:14] [OK] Fila 49: OK — Consumidor Final $72,839.00
+[2026-04-16 23:12:15] [OK] Fila 50: OK — Consumidor Final $89,906.00
+[2026-04-16 23:12:15] [OK] Fila 51: OK — Consumidor Final $43,990.80
+[2026-04-16 23:12:15] [OK] Fila 52: OK — Consumidor Final $82,268.20
+[2026-04-16 23:12:15] [OK] Fila 53: OK — Consumidor Final $49,410.90
+[2026-04-16 23:12:15] [OK] Fila 54: OK — Consumidor Final $49,814.10
+[2026-04-16 23:12:15] [OK] Fila 55: OK — Consumidor Final $94,270.00
+[2026-04-16 23:12:15] [OK] Fila 56: OK — Consumidor Final $30,587.20
+[2026-04-16 23:12:15] [OK] Fila 57: OK — Consumidor Final $70,895.00
+[2026-04-16 23:12:16] [OK] Fila 58: OK — Consumidor Final $37,375.19
+[2026-04-16 23:12:16] [OK] Fila 59: OK — Consumidor Final $36,074.70
+[2026-04-16 23:12:16] [OK] Fila 60: OK — Consumidor Final $64,691.10
+[2026-04-16 23:12:16] [OK] Fila 61: OK — Consumidor Final $54,356.00
+[2026-04-16 23:12:16] [OK] Fila 62: OK — Consumidor Final $26,009.10
+[2026-04-16 23:12:16] [OK] Fila 63: OK — Consumidor Final $58,188.65
+[2026-04-16 23:12:16] [OK] Fila 64: OK — Consumidor Final $45,544.20
+[2026-04-16 23:12:16] [OK] Fila 65: OK — Consumidor Final $66,727.70
+[2026-04-16 23:12:17] [OK] Fila 66: OK — Consumidor Final $100,771.45
+[2026-04-16 23:12:17] [OK] Fila 67: OK — Consumidor Final $50,605.10
+[2026-04-16 23:12:17] [OK] Fila 68: OK — Consumidor Final $70,170.75
+[2026-04-16 23:12:17] [OK] Fila 69: OK — Consumidor Final $62,332.40
+[2026-04-16 23:12:17] [OK] Fila 70: OK — Consumidor Final $33,682.35
+[2026-04-16 23:12:17] [OK] Fila 71: OK — Consumidor Final $56,048.20
+[2026-04-16 23:12:17] [OK] Fila 72: OK — Consumidor Final $36,554.05
+[2026-04-16 23:12:17] [OK] Fila 73: OK — Consumidor Final $30,625.40
+[2026-04-16 23:12:18] [OK] Fila 74: OK — Consumidor Final $45,655.35
+[2026-04-16 23:12:18] [OK] Fila 75: OK — Consumidor Final $46,428.85
+[2026-04-16 23:12:18] [OK] Fila 76: OK — Consumidor Final $82,003.35
+[2026-04-16 23:12:18] [OK] Fila 77: OK — Consumidor Final $27,621.10
+[2026-04-16 23:12:18] [OK] Lote genérico: 76 OK, 0 errores, 0 omitidas
+[2026-04-16 23:16:08] [OK] Seleccionadas 25 facturas PENDIENTE para autorizar
+[2026-04-16 23:16:12] [WARN] 25 factura(s) eliminada(s)
+[2026-04-16 23:16:20] [OK] Seleccionadas 25 facturas PENDIENTE para autorizar
+[2026-04-16 23:16:24] [WARN] 25 factura(s) eliminada(s)
+[2026-04-16 23:16:29] [OK] Seleccionadas 25 facturas PENDIENTE para autorizar
+[2026-04-16 23:16:32] [WARN] 25 factura(s) eliminada(s)
+[2026-04-16 23:16:35] [OK] Seleccionadas 1 facturas PENDIENTE para autorizar
+[2026-04-16 23:16:36] [WARN] 1 factura(s) eliminada(s)

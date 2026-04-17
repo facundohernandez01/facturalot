@@ -1,0 +1,23 @@
+[2026-04-15 23:38:03] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 23:38:03] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 23:38:05] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 23:38:25] [OK] Excel cargado: 4 filas
+[2026-04-15 23:38:38] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-15 23:38:39] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-15 23:38:39] [OK] Lote multi-concepto: 2 OK, 0 errores
+[2026-04-15 23:38:49] [INFO] Autenticando contribuyente id=3…
+[2026-04-15 23:38:50] [INFO] id=47 PV=2 tipo=11: último=6 → N°7
+[2026-04-15 23:38:50] [INFO] id=47 neto=1.0 iva=0.0 trib=0.0 total=1.0 receptor=CF
+[2026-04-15 23:38:50] [OK] id=47 ✓ N°7 CAE=86151779534593
+[2026-04-15 23:38:50] [INFO] id=48 PV=2 tipo=11: último=7 → N°8
+[2026-04-15 23:38:50] [INFO] id=48 neto=3.0 iva=0.0 trib=0.0 total=3.0 receptor=CF
+[2026-04-15 23:38:51] [OK] id=48 ✓ N°8 CAE=86151779535010
+[2026-04-15 23:38:51] [OK] Autorización: 2 OK, 0 errores
+[2026-04-15 23:40:47] [OK] Excel cargado: 4 filas
+[2026-04-15 23:40:48] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-15 23:40:48] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-15 23:40:48] [OK] Lote multi-concepto: 2 OK, 0 errores
+[2026-04-15 23:43:40] [OK] Excel cargado: 4 filas
+[2026-04-15 23:43:41] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-15 23:43:41] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-15 23:43:41] [OK] Lote multi-concepto: 2 OK, 0 errores

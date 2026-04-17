@@ -1,0 +1,10 @@
+[2026-04-16 09:36:21] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 09:36:21] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 09:36:22] [INFO] Tipo: Factura A (código 1)
+[2026-04-16 09:36:22] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 09:36:24] [INFO] Tipo: Factura C (código 11)
+[2026-04-16 09:36:38] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 09:36:50] [WARN] Ninguna factura PENDIENTE/RECHAZADA marcada para eliminar
+[2026-04-16 09:37:05] [WARN] 2 factura(s) eliminada(s)
+[2026-04-16 09:37:45] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-16 09:38:10] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)

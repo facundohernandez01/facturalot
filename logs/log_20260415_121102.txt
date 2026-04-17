@@ -1,0 +1,6 @@
+[2026-04-15 12:11:02] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 12:11:02] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 12:11:06] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 12:11:45] [INFO] Contribuyente: facundo h (20341165637)
+[2026-04-15 12:11:48] [OK] Cert Manager → CUIT 20341165637
+[2026-04-15 12:12:39] [OK] Cert Manager → CUIT 20341165637

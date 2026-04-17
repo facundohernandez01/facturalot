@@ -1,0 +1,17 @@
+[2026-04-15 16:58:17] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 16:58:17] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 16:58:22] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 16:58:46] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 16:58:55] [WARN] CUIT y Razón Social son obligatorios
+[2026-04-15 16:59:44] [OK] Contribuyente guardado: facundo hernandez (20341165637)
+[2026-04-15 16:59:47] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-15 16:59:52] [OK] Cert Manager → CUIT 20341165637
+[2026-04-15 17:01:09] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 17:03:37] [OK] Excel cargado: 2 filas
+[2026-04-15 17:04:46] [OK] Fila 2: OK — Consumidor Final $1.00
+[2026-04-15 17:04:46] [OK] Fila 3: OK — Consumidor Final $1.00
+[2026-04-15 17:04:46] [OK] Lote genérico: 2 OK, 0 errores, 0 omitidas
+[2026-04-15 17:07:10] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-15 17:07:19] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 17:09:25] [OK] Excel cargado: 2 filas
+[2026-04-15 18:02:00] [OK] Cert Manager → CUIT 27373827938

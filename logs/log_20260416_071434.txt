@@ -1,0 +1,47 @@
+[2026-04-16 07:14:34] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 07:14:34] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 07:14:43] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 07:14:48] [WARN] Factura id=20 eliminada
+[2026-04-16 07:14:53] [WARN] Factura id=21 eliminada
+[2026-04-16 07:14:57] [WARN] Factura id=18 eliminada
+[2026-04-16 07:14:59] [WARN] Factura id=19 eliminada
+[2026-04-16 07:15:05] [WARN] Factura id=34 eliminada
+[2026-04-16 07:15:08] [WARN] Factura id=33 eliminada
+[2026-04-16 07:15:11] [WARN] Factura id=32 eliminada
+[2026-04-16 07:15:14] [WARN] Factura id=31 eliminada
+[2026-04-16 07:15:18] [WARN] Factura id=27 eliminada
+[2026-04-16 07:15:21] [WARN] Factura id=25 eliminada
+[2026-04-16 07:15:23] [WARN] Factura id=23 eliminada
+[2026-04-16 07:15:28] [WARN] Factura id=17 eliminada
+[2026-04-16 07:15:32] [INFO] Facturas deseleccionadas
+[2026-04-16 07:15:33] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 07:15:34] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 07:15:38] [WARN] Factura id=42 eliminada
+[2026-04-16 07:15:41] [WARN] Factura id=41 eliminada
+[2026-04-16 07:15:44] [WARN] Factura id=40 eliminada
+[2026-04-16 07:15:46] [WARN] Factura id=39 eliminada
+[2026-04-16 07:15:49] [WARN] Factura id=30 eliminada
+[2026-04-16 07:15:52] [WARN] Factura id=29 eliminada
+[2026-04-16 07:15:54] [WARN] Factura id=28 eliminada
+[2026-04-16 07:15:56] [WARN] Factura id=26 eliminada
+[2026-04-16 07:15:57] [WARN] Factura id=24 eliminada
+[2026-04-16 07:16:00] [WARN] Factura id=22 eliminada
+[2026-04-16 07:16:03] [WARN] Factura id=16 eliminada
+[2026-04-16 07:16:07] [WARN] Factura id=15 eliminada
+[2026-04-16 07:16:09] [WARN] Factura id=14 eliminada
+[2026-04-16 07:16:10] [WARN] Factura id=13 eliminada
+[2026-04-16 07:16:12] [WARN] Factura id=12 eliminada
+[2026-04-16 07:16:13] [WARN] Factura id=11 eliminada
+[2026-04-16 07:16:15] [WARN] Factura id=9 eliminada
+[2026-04-16 07:16:16] [WARN] Factura id=10 eliminada
+[2026-04-16 07:16:18] [WARN] Factura id=8 eliminada
+[2026-04-16 07:16:21] [WARN] Factura id=7 eliminada
+[2026-04-16 07:16:23] [WARN] Factura id=6 eliminada
+[2026-04-16 07:16:25] [WARN] Factura id=4 eliminada
+[2026-04-16 07:16:27] [WARN] Factura id=5 eliminada
+[2026-04-16 07:16:43] [INFO] Facturas deseleccionadas
+[2026-04-16 07:16:44] [OK] Seleccionadas 0 facturas PENDIENTE para autorizar
+[2026-04-16 07:17:10] [INFO] Facturas deseleccionadas
+[2026-04-16 07:17:59] [OK] Excel cargado: 4 filas
+[2026-04-16 07:18:37] [OK] Excel cargado: 4 filas
+[2026-04-16 07:18:54] [OK] Excel cargado: 4 filas

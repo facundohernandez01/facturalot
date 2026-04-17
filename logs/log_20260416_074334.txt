@@ -1,0 +1,9 @@
+[2026-04-16 07:43:34] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 07:43:34] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 07:43:44] [OK] Excel cargado: 4 filas
+[2026-04-16 07:44:05] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 07:44:11] [OK] Fila 2: OK — Consumidor Final $1.00
+[2026-04-16 07:44:11] [OK] Fila 3: OK — Consumidor Final $1.00
+[2026-04-16 07:44:11] [OK] Fila 4: OK — Consumidor Final $1.00
+[2026-04-16 07:44:11] [OK] Fila 5: OK — Consumidor Final $1.00
+[2026-04-16 07:44:11] [OK] Lote genérico: 4 OK, 0 errores, 0 omitidas

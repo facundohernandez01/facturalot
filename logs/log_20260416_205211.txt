@@ -1,0 +1,16 @@
+[2026-04-16 20:52:11] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 20:52:11] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 20:52:13] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 20:55:59] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-16 20:56:32] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 20:57:12] [INFO] Tipo: Factura A (código 1)
+[2026-04-16 20:57:12] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 20:57:36] [OK] Excel cargado: 4 filas
+[2026-04-16 20:57:44] [OK] Fila 2: OK — Consumidor Final $1.21
+[2026-04-16 20:57:44] [OK] Fila 3: OK — Consumidor Final $1.21
+[2026-04-16 20:57:44] [OK] Fila 4: OK — Consumidor Final $1.21
+[2026-04-16 20:57:44] [OK] Fila 5: OK — Consumidor Final $1.21
+[2026-04-16 20:57:44] [OK] Lote genérico: 4 OK, 0 errores, 0 omitidas
+[2026-04-16 20:58:20] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 20:58:21] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 22:26:31] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)

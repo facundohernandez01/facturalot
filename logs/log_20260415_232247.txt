@@ -1,0 +1,11 @@
+[2026-04-15 23:22:47] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 23:22:47] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 23:22:49] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 23:23:05] [OK] Excel cargado: 4 filas
+[2026-04-15 23:23:12] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-15 23:23:12] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-15 23:23:12] [OK] Lote multi-concepto: 2 OK, 0 errores
+[2026-04-15 23:23:23] [INFO] Autenticando contribuyente id=3…
+[2026-04-15 23:23:33] [WARN] Autorización: 0 OK, 2 errores
+[2026-04-15 23:29:24] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-15 23:29:30] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)

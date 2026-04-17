@@ -1,0 +1,2 @@
+[2026-04-15 16:55:11] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 16:55:11] [INFO] Seleccioná un contribuyente para ver sus comprobantes

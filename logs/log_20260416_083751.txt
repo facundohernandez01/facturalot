@@ -1,0 +1,32 @@
+[2026-04-16 08:37:51] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 08:37:51] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 08:38:01] [OK] Excel cargado: 4 filas
+[2026-04-16 08:38:12] [WARN] Seleccione contribuyente antes de procesar
+[2026-04-16 08:38:18] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 08:38:23] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-16 08:38:23] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-16 08:38:23] [OK] Lote multi-concepto: 2 OK, 0 errores
+[2026-04-16 08:39:01] [INFO] Facturas deseleccionadas
+[2026-04-16 08:39:02] [OK] Seleccionadas 6 facturas PENDIENTE para autorizar
+[2026-04-16 08:39:02] [OK] Seleccionadas 6 facturas PENDIENTE para autorizar
+[2026-04-16 08:39:04] [WARN] Factura id=61 eliminada
+[2026-04-16 08:39:09] [WARN] Factura id=56 eliminada
+[2026-04-16 08:39:11] [WARN] Factura id=58 eliminada
+[2026-04-16 08:39:12] [WARN] Factura id=59 eliminada
+[2026-04-16 08:39:14] [WARN] Factura id=57 eliminada
+[2026-04-16 08:39:16] [WARN] Factura id=60 eliminada
+[2026-04-16 08:39:19] [WARN] Factura id=3 eliminada
+[2026-04-16 08:39:21] [WARN] Factura id=2 eliminada
+[2026-04-16 08:39:23] [WARN] Factura id=1 eliminada
+[2026-04-16 08:43:21] [OK] Fila 2: OK — Consumidor Final $1.00
+[2026-04-16 08:43:21] [OK] Fila 3: OK — Consumidor Final $1.00
+[2026-04-16 08:43:21] [OK] Fila 4: OK — Consumidor Final $1.00
+[2026-04-16 08:43:21] [OK] Fila 5: OK — Consumidor Final $1.00
+[2026-04-16 08:43:21] [OK] Lote genérico: 4 OK, 0 errores, 0 omitidas
+[2026-04-16 08:43:45] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 08:43:47] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-16 08:43:49] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 08:43:52] [WARN] Factura id=63 eliminada
+[2026-04-16 08:43:53] [WARN] Factura id=64 eliminada
+[2026-04-16 08:43:55] [WARN] Factura id=65 eliminada
+[2026-04-16 08:43:56] [WARN] Factura id=62 eliminada

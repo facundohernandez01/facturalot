@@ -1,0 +1,6 @@
+[2026-04-16 08:19:40] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 08:19:40] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 08:19:43] [INFO] OPTION → key='Factura A'
+[2026-04-16 08:19:43] [INFO] VALUE inicial → 'Nota de Débito A'
+[2026-04-16 08:19:43] [INFO] OPTION → key='Nota de Débito A'
+[2026-04-16 08:19:43] [INFO] VALUE inicial → 'Nota de Débito A'

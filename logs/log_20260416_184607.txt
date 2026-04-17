@@ -1,0 +1,3 @@
+[2026-04-16 18:46:07] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 18:46:07] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 18:46:09] [INFO] Contribuyente: facundo hernandez (20341165637)

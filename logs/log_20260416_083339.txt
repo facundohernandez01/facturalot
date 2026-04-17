@@ -1,0 +1,17 @@
+[2026-04-16 08:33:39] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 08:33:39] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 08:33:41] [INFO] Tipo: Nota de Débito A (código 2)
+[2026-04-16 08:33:41] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 08:33:48] [INFO] Tipo: Nota de Crédito B (código 8)
+[2026-04-16 08:33:50] [INFO] Tipo: Nota de Débito A (código 2)
+[2026-04-16 08:33:50] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 08:33:51] [INFO] Tipo: Nota de Crédito A (código 3)
+[2026-04-16 08:33:51] [WARN] ⚠ Factura A requiere IVA discriminado.
+[2026-04-16 08:33:52] [INFO] Tipo: Nota de Crédito B (código 8)
+[2026-04-16 08:33:54] [INFO] Tipo: Nota de Débito C (código 12)
+[2026-04-16 08:33:59] [INFO] Tipo: Factura C (código 11)
+[2026-04-16 08:34:09] [OK] Excel cargado: 4 filas
+[2026-04-16 08:35:47] [WARN] Seleccione contribuyente antes de procesar
+[2026-04-16 08:35:56] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 08:36:40] [INFO] Tipo: Factura A (código 1)
+[2026-04-16 08:36:40] [WARN] ⚠ Factura A requiere IVA discriminado.

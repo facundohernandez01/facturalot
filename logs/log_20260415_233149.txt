@@ -1,0 +1,3 @@
+[2026-04-15 23:31:49] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 23:31:49] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 23:31:51] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)

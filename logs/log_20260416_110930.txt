@@ -1,0 +1,5 @@
+[2026-04-16 11:09:31] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 11:09:31] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 11:09:39] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 11:09:44] [INFO] Tipo: Factura A (código 1)
+[2026-04-16 11:09:44] [WARN] ⚠ Factura A requiere IVA discriminado.

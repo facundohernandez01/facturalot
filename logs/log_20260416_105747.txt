@@ -1,0 +1,4 @@
+[2026-04-16 10:57:47] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 10:57:47] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 10:57:54] [INFO] Tipo: Nota de Crédito A (código 3)
+[2026-04-16 10:57:54] [WARN] ⚠ Factura A requiere IVA discriminado.

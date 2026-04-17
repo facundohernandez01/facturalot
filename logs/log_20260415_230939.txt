@@ -1,0 +1,25 @@
+[2026-04-15 23:09:39] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-15 23:09:39] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-15 23:09:41] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-15 23:09:48] [OK] Seleccionadas 2 facturas PENDIENTE para autorizar
+[2026-04-15 23:09:48] [OK] Seleccionadas 2 facturas PENDIENTE para autorizar
+[2026-04-15 23:09:50] [OK] Seleccionadas 2 facturas PENDIENTE para autorizar
+[2026-04-15 23:09:51] [INFO] Facturas deseleccionadas
+[2026-04-15 23:09:53] [OK] Seleccionadas 2 facturas PENDIENTE para autorizar
+[2026-04-15 23:09:56] [INFO] Facturas deseleccionadas
+[2026-04-15 23:10:58] [INFO] Facturas deseleccionadas
+[2026-04-15 23:10:58] [INFO] Facturas deseleccionadas
+[2026-04-15 23:11:07] [OK] Excel cargado: 2 filas
+[2026-04-15 23:11:45] [OK] Fila 2: OK — Consumidor Final $1.00
+[2026-04-15 23:11:46] [OK] Fila 3: OK — Consumidor Final $1.00
+[2026-04-15 23:11:46] [OK] Lote genérico: 2 OK, 0 errores, 0 omitidas
+[2026-04-15 23:17:58] [OK] Excel cargado: 4 filas
+[2026-04-15 23:18:05] [OK] Grupo id=1: OK — Consumidor Final $1.00 (1 ítems)
+[2026-04-15 23:18:05] [OK] Grupo id=2: OK — Consumidor Final $3.00 (3 ítems)
+[2026-04-15 23:18:05] [OK] Lote multi-concepto: 2 OK, 0 errores
+[2026-04-15 23:20:28] [ERROR] Error contrib id=634: No module named 'configwsfe'
+[2026-04-15 23:20:28] [ERROR] Error contrib id=3: No module named 'configwsfe'
+[2026-04-15 23:20:28] [WARN] Autorización: 0 OK, 4 errores
+[2026-04-15 23:21:44] [INFO] Autenticando contribuyente id=634…
+[2026-04-15 23:21:54] [INFO] Autenticando contribuyente id=3…
+[2026-04-15 23:22:05] [WARN] Autorización: 0 OK, 4 errores

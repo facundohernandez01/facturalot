@@ -1,0 +1,6 @@
+[2026-04-16 00:18:19] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 00:18:19] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 00:18:22] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 00:18:29] [WARN] Factura id=44 eliminada
+[2026-04-16 00:18:32] [WARN] Factura id=43 eliminada
+[2026-04-16 00:18:50] [ERROR] AFIP rechazó NC: ARCA rechazo: Obs 10197: Si el comprobante es Debito o Credito, enviar estructura CbteAsoc o PeriodoAsoc.

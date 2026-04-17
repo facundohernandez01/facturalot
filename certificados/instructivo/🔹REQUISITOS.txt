@@ -1,0 +1,27 @@
+🔹REQUISITOS
+✔️ Clave fiscal
+✔️ Servicios habilitados:
+▪️Administrador de Certificados Digitales
+▪️Administrador de Relaciones
+
+🔹 1. VALIDAR CERTIFICADO
+✔️ enerás pedido de certificado con el botón color XXX
+
+🔹 2. AFIP (Administrador de Certificados)
+✔️ Ingresar en ARCA (Administración de certificados) 
+✔️ Subír el CSR
+✔️ Descargar el .crt
+
+🔹 3. Tu app
+✔️ Importás el .crt
+🔹 4. AFIP (Administrador de Relaciones)
+
+Tenés que asociar el certificado al servicio:
+Servicio: WSFEv1 (Facturación Electrónica)
+https://serviciosweb.afip.gob.ar/ClaveFiscal/AdminRel/relationAdd.aspx
+
+Computador:
+CUIT:CN_DEL_CERTIFICADO
+
+👉 Ejemplo:
+20301112223:mi_certificado

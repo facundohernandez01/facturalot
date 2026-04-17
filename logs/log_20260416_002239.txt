@@ -1,0 +1,6 @@
+[2026-04-16 00:22:39] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 00:22:39] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 00:22:46] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 00:22:53] [OK] ✓ Nota de Crédito C N°0002C00000001 CAE=86161781405836
+[2026-04-16 00:23:07] [OK] ✓ Nota de Crédito C N°0002C00000002 CAE=86161781413510
+[2026-04-16 00:23:42] [OK] ✓ Nota de Crédito C N°0002C00000003 CAE=86161781436331

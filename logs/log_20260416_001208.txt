@@ -1,0 +1,15 @@
+[2026-04-16 00:12:08] [OK] Sistema inicializado — DB: facturacion.db
+[2026-04-16 00:12:08] [INFO] Seleccioná un contribuyente para ver sus comprobantes
+[2026-04-16 00:12:17] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
+[2026-04-16 00:12:27] [WARN] Factura id=46 eliminada
+[2026-04-16 00:12:31] [WARN] Factura id=45 eliminada
+[2026-04-16 00:13:07] [INFO] Facturas deseleccionadas
+[2026-04-16 00:13:10] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 00:13:11] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 00:13:13] [INFO] Facturas deseleccionadas
+[2026-04-16 00:13:14] [INFO] Facturas deseleccionadas
+[2026-04-16 00:13:15] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 00:13:15] [OK] Seleccionadas 4 facturas PENDIENTE para autorizar
+[2026-04-16 00:13:20] [WARN] Factura id=36 eliminada
+[2026-04-16 00:14:27] [INFO] Contribuyente: facundo hernandez (20341165637)
+[2026-04-16 00:16:42] [INFO] Contribuyente: Constanza Lucia Lopez (27373827938)
